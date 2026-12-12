@@ -51,12 +51,16 @@ I enjoy combining technology, design, and creativity to develop practical soluti
 
 ## 03 — Featured Projects
 
-| Project | Description | Repository |
+| Project | Technology | Repository |
 | :--- | :--- | :---: |
-| **Personal Portfolio** | Interactive portfolio with modern animations and responsive design. | [View](https://github.com/123-xy/pavan-kumar-portfolio) |
-| **Blackboard Café** | Digital website experience for hospitality and dining. | [View](https://github.com/123-xy/blackboard-cafe) |
-| **Zangle** | Corporate website project. | [View](https://github.com/123-xy/Zangle) |
-| **Mooshak's Modak Mission** | Interactive web-based game. | [View](https://github.com/123-xy/Mooshak-s-Modak-Mission-) |
+| **Personal Portfolio** | React, Vite, Tailwind CSS, Framer Motion | [View](https://github.com/123-xy/pavan-kumar-portfolio) |
+| **Blackboard Café** | Next.js, TypeScript, Prisma, PostgreSQL | [View](https://github.com/123-xy/blackboard-website) |
+| **Bappa's Modak Quest** | HTML, CSS, JavaScript, Canvas | [View](https://github.com/123-xy/Mooshak-s-Modak-Mission-) |
+
+### Currently in Development
+
+- [Zangle Technologies](https://github.com/123-xy/Zangle)
+  — Corporate website project; source restoration pending.
 
 ---
 
