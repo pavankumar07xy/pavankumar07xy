@@ -4,7 +4,7 @@
 
 ![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&width=600&lines=Learn.+Build.+Innovate.;Always+Learning.+Always+Building.)
 
-![Profile views](https://komarev.com/ghpvc/?username=123-xy&color=2563eb&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=pavankumar07xy&color=2563eb&style=flat-square)
 
 ## 💫 About Me
 
@@ -12,7 +12,7 @@ I'm a passionate developer exploring full-stack development, artificial intellig
 
 ## 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/123-xy) [![Portfolio](https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pavankumarbandi.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/pavan-kumar-705203385/) [![Instagram](https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_pavan_kumar__07/) [![X](https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Pavan07S)
+[![GitHub](https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavankumar07xy) [![Portfolio](https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pavankumarbandi.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/pavan-kumar-705203385/) [![Instagram](https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_pavan_kumar__07/) [![X](https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Pavan07S)
 
 ## 💻 Tech Stack
 
@@ -69,35 +69,35 @@ Technologies represented in my projects and development environment.
 ## 🚀 Featured Projects
 
 <table>
-<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/blackboard-website">Blackboard Restaurant</a></h3><p>Full-stack restaurant website and admin dashboard.</p><p><code>Next.js · Prisma · PostgreSQL</code></p><a href="https://github.com/123-xy/blackboard-website">Source code</a> · <a href="https://blackboardrestaurant.com">Live demo</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/pavan-kumar">Personal Portfolio</a></h3><p>Interactive developer portfolio.</p><p><code>React · Vite · Framer Motion</code></p><a href="https://github.com/123-xy/pavan-kumar">Source code</a> · <a href="https://pavankumarbandi.vercel.app">Live demo</a></td></tr>
-<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/Study-Assistant">Study Assistant</a></h3><p>AI-powered learning and document processing.</p><p><code>Gemini · React · Express</code></p><a href="https://github.com/123-xy/Study-Assistant">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/cloudfen-enterprise">Cloudfen Enterprise</a></h3><p>Interactive enterprise website.</p><p><code>Next.js · Three.js · GSAP</code></p><a href="https://github.com/123-xy/cloudfen-enterprise">Source code</a></td></tr>
-<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/REBUILD-AI">REBUILD AI</a></h3><p>AI-integrated Android application.</p><p><code>Android · Gemini · Gradle</code></p><a href="https://github.com/123-xy/REBUILD-AI">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/zangle-technologies">Zangle Technologies</a></h3><p>Modern corporate web experience.</p><p><code>React · Three.js · TypeScript</code></p><a href="https://github.com/123-xy/zangle-technologies">Source code</a></td></tr>
-<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/SynSphere">SynSphere</a></h3><p>Responsive technology website.</p><p><code>HTML · CSS · JavaScript</code></p><a href="https://github.com/123-xy/SynSphere">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/Advance-tech-club">Advance Tech Club</a></h3><p>Real-time communication web project.</p><p><code>Node.js · Express · Socket.IO</code></p><a href="https://github.com/123-xy/Advance-tech-club">Source code</a></td></tr>
-<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/Mooshak-s-Modak-Mission-">Mooshak's Modak Mission</a></h3><p>Festival-inspired browser game.</p><p><code>HTML · CSS · JavaScript</code></p><a href="https://github.com/123-xy/Mooshak-s-Modak-Mission-">Source code</a></td><td></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/blackboard-website">Blackboard Restaurant</a></h3><p>Full-stack restaurant website and admin dashboard.</p><p><code>Next.js · Prisma · PostgreSQL</code></p><a href="https://github.com/pavankumar07xy/blackboard-website">Source code</a> · <a href="https://blackboardrestaurant.com">Live demo</a></td><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/pavan-kumar">Personal Portfolio</a></h3><p>Interactive developer portfolio.</p><p><code>React · Vite · Framer Motion</code></p><a href="https://github.com/pavankumar07xy/pavan-kumar">Source code</a> · <a href="https://pavankumarbandi.vercel.app">Live demo</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/Study-Assistant">Study Assistant</a></h3><p>AI-powered learning and document processing.</p><p><code>Gemini · React · Express</code></p><a href="https://github.com/pavankumar07xy/Study-Assistant">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/cloudfen-enterprise">Cloudfen Enterprise</a></h3><p>Interactive enterprise website.</p><p><code>Next.js · Three.js · GSAP</code></p><a href="https://github.com/pavankumar07xy/cloudfen-enterprise">Source code</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/REBUILD-AI">REBUILD AI</a></h3><p>AI-integrated Android application.</p><p><code>Android · Gemini · Gradle</code></p><a href="https://github.com/pavankumar07xy/REBUILD-AI">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/zangle-technologies">Zangle Technologies</a></h3><p>Modern corporate web experience.</p><p><code>React · Three.js · TypeScript</code></p><a href="https://github.com/pavankumar07xy/zangle-technologies">Source code</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/SynSphere">SynSphere</a></h3><p>Responsive technology website.</p><p><code>HTML · CSS · JavaScript</code></p><a href="https://github.com/pavankumar07xy/SynSphere">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/Advance-tech-club">Advance Tech Club</a></h3><p>Real-time communication web project.</p><p><code>Node.js · Express · Socket.IO</code></p><a href="https://github.com/pavankumar07xy/Advance-tech-club">Source code</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/Mooshak-s-Modak-Mission-">Mooshak's Modak Mission</a></h3><p>Festival-inspired browser game.</p><p><code>HTML · CSS · JavaScript</code></p><a href="https://github.com/pavankumar07xy/Mooshak-s-Modak-Mission-">Source code</a></td><td></td></tr>
 </table>
 
 ## 📊 GitHub Stats
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=123-xy&layout=compact&theme=dark)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pavankumar07xy&layout=compact&theme=dark)
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=123-xy&show_icons=true&theme=dark)
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=pavankumar07xy&show_icons=true&theme=dark)
 
-![Contribution streak](https://streak-stats.demolab.com?user=123-xy&theme=dark)
+![Contribution streak](https://streak-stats.demolab.com?user=pavankumar07xy&theme=dark)
 
 ## 🏆 GitHub Trophies
 
-![GitHub trophies](https://github-profile-trophy.vercel.app/?username=123-xy&theme=darkhub&no-frame=true&column=4)
+![GitHub trophies](https://github-profile-trophy.vercel.app/?username=pavankumar07xy&theme=darkhub&no-frame=true&column=4)
 
 ## 📈 Contribution Activity
 
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=123-xy&theme=github-compact&area=true)
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pavankumar07xy&theme=github-compact&area=true)
 
 ## 🐍 Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/123-xy/123-xy/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/123-xy/123-xy/output/github-contribution-grid-snake.svg">
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/123-xy/123-xy/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavankumar07xy/pavankumar07xy/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pavankumar07xy/pavankumar07xy/output/github-contribution-grid-snake.svg">
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/pavankumar07xy/pavankumar07xy/output/github-contribution-grid-snake.svg">
 </picture>
 
 ---
