@@ -16,7 +16,6 @@ I'm a passionate developer exploring full-stack development, artificial intellig
 
 ## 💻 Tech Stack
 
-![Animated technology stack — scrolling badges with neon outlines](assets/tech-stack-animated.svg)
 
 Technologies represented in my projects and development environment.
 
