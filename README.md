@@ -1,127 +1,111 @@
-<!-- ==================== HEADER ==================== -->
+# Hi, I'm Pavan Kumar 👋
 
-<div align="center">
+**Full-Stack Development | Artificial Intelligence | UI/UX**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=Pavan%20Kumar&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Web%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=18" width="100%" />
+![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&width=600&lines=Learn.+Build.+Innovate.;Always+Learning.+Always+Building.)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Turning+Ideas+Into+Digital+Experiences;Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Always+Learning.+Always+Building." alt="Typing SVG" />
+![Profile views](https://komarev.com/ghpvc/?username=123-xy&color=2563eb&style=flat-square)
 
-<br/>
+## 💫 About Me
 
-![Web Development](https://img.shields.io/badge/Web_Development-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![UI/UX](https://img.shields.io/badge/UI%2FUX-0D1117?style=for-the-badge&logo=figma&logoColor=white)
-![AI Enthusiast](https://img.shields.io/badge/AI_Enthusiast-2563EB?style=for-the-badge)
+I'm a passionate developer exploring full-stack development, artificial intelligence and modern UI/UX design. I enjoy turning ideas into practical digital solutions and building interactive, user-friendly applications. I'm constantly learning, experimenting and improving my technical skills.
 
-</div>
+## 🌐 Connect With Me
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/123-xy) [![Portfolio](https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pavankumarbandi.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/pavan-kumar-705203385/) [![Instagram](https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_pavan_kumar__07/) [![X](https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Pavan07S)
 
-## 01 — About Me
+## 💻 Tech Stack
 
-I'm a developer passionate about building modern, responsive, and interactive digital experiences.
+Technologies represented in my projects and development environment.
 
-I enjoy combining technology, design, and creativity to develop practical solutions and meaningful applications.
+### Programming & markup
 
-- Building responsive websites and digital experiences.
-- Exploring artificial intelligence and machine learning.
-- Interested in modern UI/UX and interactive animations.
-- Continuously learning and improving my development skills.
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-efd81d?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
 
----
+### Frontend
 
-## 02 — Technology Stack
+![React](https://img.shields.io/badge/React-087ea4?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891b2?style=for-the-badge&logo=tailwindcss&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-ca4245?style=for-the-badge&logo=reactrouter&logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix%20UI-333333?style=for-the-badge&logo=radixui&logoColor=white)
 
-<div align="center">
+### Backend & APIs
 
-### Frontend Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-333333?style=for-the-badge&logo=express&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white) ![NextAuth](https://img.shields.io/badge/NextAuth-7950cf?style=for-the-badge&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3068b7?style=for-the-badge&logo=zod&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-e31b23?style=for-the-badge&logo=twilio&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind&theme=dark" />
+### Databases
 
-### Design & Animation
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2d3748?style=for-the-badge&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-dc382d?style=for-the-badge&logo=redis&logoColor=white) ![Upstash](https://img.shields.io/badge/Upstash-009c76?style=for-the-badge&logo=upstash&logoColor=white)
 
-<img src="https://img.shields.io/badge/Framer_Motion-0D1117?style=for-the-badge&logo=framer&logoColor=white" />
+### AI integration
 
-### Development Tools
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Anthropic SDK](https://img.shields.io/badge/Anthropic%20SDK-b96e50?style=for-the-badge&logo=anthropic&logoColor=white) ![Google AI Studio](https://img.shields.io/badge/Google%20AI%20Studio-3467d6?style=for-the-badge&logo=google&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
+### Animation & 3D
 
-</div>
+![Three.js](https://img.shields.io/badge/Three.js-181818?style=for-the-badge&logo=threedotjs&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-a21caf?style=for-the-badge&logo=framer&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-468900?style=for-the-badge&logo=gsap&logoColor=white) ![React Three Fiber](https://img.shields.io/badge/React%20Three%20Fiber-2563eb?style=for-the-badge&logo=react&logoColor=white) ![Motion](https://img.shields.io/badge/Motion-7c3aed?style=for-the-badge&logo=motion&logoColor=white)
 
----
+### Development & deployment
 
-## 03 — Featured Projects
+![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-171717?style=for-the-badge&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-cb3837?style=for-the-badge&logo=npm&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303a?style=for-the-badge&logo=gradle&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-238636?style=for-the-badge&logo=androidstudio&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2e8b57?style=for-the-badge&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4b32c3?style=for-the-badge&logo=eslint&logoColor=white)
 
-| Project | Technology | Repository |
-| :--- | :--- | :---: |
-| **Personal Portfolio** | React, Vite, Tailwind CSS, Framer Motion | [View](https://github.com/123-xy/pavan-kumar-portfolio) |
-| **Blackboard Café** | Next.js, TypeScript, Prisma, PostgreSQL | [View](https://github.com/123-xy/blackboard-website) |
-| **Bappa's Modak Quest** | HTML, CSS, JavaScript, Canvas | [View](https://github.com/123-xy/Mooshak-s-Modak-Mission-) |
 
-### Currently in Development
+## 🌱 Additional technologies & areas of learning
 
-- [Zangle Technologies](https://github.com/123-xy/Zangle)
-  — Corporate website project; source restoration pending.
+### Languages
 
----
+![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-00599c?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599c?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-b07219?style=for-the-badge&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175c2?style=for-the-badge&logo=dart&logoColor=white)
 
-## 04 — GitHub Analytics
+### Data & cloud
 
-<div align="center">
+![MongoDB](https://img.shields.io/badge/MongoDB-22863a?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-d97706?style=for-the-badge&logo=firebase&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285f4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-b66d00?style=for-the-badge&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7b42bc?style=for-the-badge&logo=terraform&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-16865b?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=123-xy&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+### AI & data science
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=123-xy&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+![LangChain](https://img.shields.io/badge/LangChain-176b63?style=for-the-badge&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-7950cf?style=for-the-badge&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-ed8500?style=for-the-badge&logo=tensorflow&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-b68b00?style=for-the-badge&logo=huggingface&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-16865b?style=for-the-badge&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white)
 
-<br/><br/>
+### Frameworks & tools
 
-<img width="70%" src="https://streak-stats.demolab.com?user=123-xy&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+![Linux](https://img.shields.io/badge/Linux-a68b00?style=for-the-badge&logo=linux&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-a259ff?style=for-the-badge&logo=figma&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007acc?style=for-the-badge&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569b?style=for-the-badge&logo=flutter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=for-the-badge&logo=githubactions&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-008ba3?style=for-the-badge&logo=canva&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-ff6c37?style=for-the-badge&logo=postman&logoColor=white)
 
-</div>
 
----
+## 🚀 Featured Projects
 
-## 05 — Contribution Activity
+<table>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/blackboard-website">Blackboard Restaurant</a></h3><p>Full-stack restaurant website and admin dashboard.</p><p><code>Next.js · Prisma · PostgreSQL</code></p><a href="https://github.com/123-xy/blackboard-website">Source code</a> · <a href="https://blackboardrestaurant.com">Live demo</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/pavan-kumar">Personal Portfolio</a></h3><p>Interactive developer portfolio.</p><p><code>React · Vite · Framer Motion</code></p><a href="https://github.com/123-xy/pavan-kumar">Source code</a> · <a href="https://pavankumarbandi.vercel.app">Live demo</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/Study-Assistant">Study Assistant</a></h3><p>AI-powered learning and document processing.</p><p><code>Gemini · React · Express</code></p><a href="https://github.com/123-xy/Study-Assistant">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/cloudfen-enterprise">Cloudfen Enterprise</a></h3><p>Interactive enterprise website.</p><p><code>Next.js · Three.js · GSAP</code></p><a href="https://github.com/123-xy/cloudfen-enterprise">Source code</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/REBUILD-AI">REBUILD AI</a></h3><p>AI-integrated Android application.</p><p><code>Android · Gemini · Gradle</code></p><a href="https://github.com/123-xy/REBUILD-AI">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/zangle-technologies">Zangle Technologies</a></h3><p>Modern corporate web experience.</p><p><code>React · Three.js · TypeScript</code></p><a href="https://github.com/123-xy/zangle-technologies">Source code</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/SynSphere">SynSphere</a></h3><p>Responsive technology website.</p><p><code>HTML · CSS · JavaScript</code></p><a href="https://github.com/123-xy/SynSphere">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/Advance-tech-club">Advance Tech Club</a></h3><p>Real-time communication web project.</p><p><code>Node.js · Express · Socket.IO</code></p><a href="https://github.com/123-xy/Advance-tech-club">Source code</a></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/123-xy/Mooshak-s-Modak-Mission-">Mooshak's Modak Mission</a></h3><p>Festival-inspired browser game.</p><p><code>HTML · CSS · JavaScript</code></p><a href="https://github.com/123-xy/Mooshak-s-Modak-Mission-">Source code</a></td><td></td></tr>
+</table>
 
-<div align="center">
+## 📊 GitHub Stats
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=123-xy&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=123-xy&layout=compact&theme=dark)
 
-</div>
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=123-xy&show_icons=true&theme=dark)
 
----
+![Contribution streak](https://streak-stats.demolab.com?user=123-xy&theme=dark)
 
-## 06 — Currently Exploring
+## 🏆 GitHub Trophies
 
-- Full-stack web development
-- Artificial intelligence and RAG applications
-- Modern frontend architecture
-- Interactive user experiences
-- Real-world software solutions
+![GitHub trophies](https://github-profile-trophy.vercel.app/?username=123-xy&theme=darkhub&no-frame=true&column=4)
 
----
+## 📈 Contribution Activity
 
-## 07 — Connect With Me
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=123-xy&theme=github-compact&area=true)
 
-<div align="center">
+## 🐍 Contribution Snake
 
-<a href="https://github.com/123-xy">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://github.com/123-xy/pavan-kumar-portfolio">
-<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/123-xy/123-xy/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/123-xy/123-xy/output/github-contribution-grid-snake.svg">
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/123-xy/123-xy/output/github-contribution-grid-snake.svg">
+</picture>
 
 ---
 
 <div align="center">
 
-### Always learning. Always building.
+### Always Learning. Always Building.
 
 *Code with purpose. Design with creativity. Build with impact.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" width="100%" />
 
 </div>
