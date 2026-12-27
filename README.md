@@ -69,6 +69,11 @@ Technologies represented in my projects and development environment.
 
 ## 🚀 Featured Projects
 
+- [After Hours Mobile](https://github.com/pavankumar07xy/afterhours-mobile) — Expo mobile app.
+- [After Hours Admin](https://github.com/pavankumar07xy/afterhours-admin) — Next.js admin dashboard.
+- [Smile Care Hospital](https://github.com/pavankumar07xy/smilecare-hospital) — Hospital website.
+- [Velora Eyewear](https://github.com/pavankumar07xy/velora-eyewear) — Eyewear website.
+
 <table>
 <tr><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/blackboard-website">Blackboard Restaurant</a></h3><p>Full-stack restaurant website and admin dashboard.</p><p><code>Next.js · Prisma · PostgreSQL</code></p><a href="https://github.com/pavankumar07xy/blackboard-website">Source code</a> · <a href="https://blackboardrestaurant.com">Live demo</a></td><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/pavan-kumar">Personal Portfolio</a></h3><p>Interactive developer portfolio.</p><p><code>React · Vite · Framer Motion</code></p><a href="https://github.com/pavankumar07xy/pavan-kumar">Source code</a> · <a href="https://pavankumarbandi.vercel.app">Live demo</a></td></tr>
 <tr><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/Study-Assistant">Study Assistant</a></h3><p>AI-powered learning and document processing.</p><p><code>Gemini · React · Express</code></p><a href="https://github.com/pavankumar07xy/Study-Assistant">Source code</a></td><td width="50%" valign="top"><h3><a href="https://github.com/pavankumar07xy/cloudfen-enterprise">Cloudfen Enterprise</a></h3><p>Interactive enterprise website.</p><p><code>Next.js · Three.js · GSAP</code></p><a href="https://github.com/pavankumar07xy/cloudfen-enterprise">Source code</a></td></tr>
